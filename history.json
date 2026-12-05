@@ -1,38 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T00:15:02.137Z",
+  "generatedAt": "2026-12-05T08:01:43.520Z",
   "samples": [
-    {
-      "generatedAt": "2026-11-28T05:01:51.413Z",
-      "overallStatus": "operational",
-      "stale": false,
-      "checks": [
-        {
-          "id": "auth_gateway",
-          "status": "operational",
-          "checkedAt": "2026-11-28T05:01:51.413Z",
-          "latencyMs": 787
-        },
-        {
-          "id": "synthetic_account",
-          "status": "operational",
-          "checkedAt": "2026-11-28T05:01:51.413Z",
-          "latencyMs": 955
-        },
-        {
-          "id": "database_rls",
-          "status": "operational",
-          "checkedAt": "2026-11-28T05:01:51.413Z",
-          "latencyMs": 526
-        },
-        {
-          "id": "edge_functions",
-          "status": "operational",
-          "checkedAt": "2026-11-28T05:01:51.413Z",
-          "latencyMs": 537
-        }
-      ]
-    },
     {
       "generatedAt": "2026-11-28T14:16:54.117Z",
       "overallStatus": "operational",
@@ -464,6 +433,37 @@
           "status": "operational",
           "checkedAt": "2026-12-05T00:15:02.137Z",
           "latencyMs": 4754
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-05T08:01:43.520Z",
+      "overallStatus": "operational",
+      "stale": false,
+      "checks": [
+        {
+          "id": "auth_gateway",
+          "status": "operational",
+          "checkedAt": "2026-12-05T08:01:43.520Z",
+          "latencyMs": 1064
+        },
+        {
+          "id": "synthetic_account",
+          "status": "operational",
+          "checkedAt": "2026-12-05T08:01:43.520Z",
+          "latencyMs": 1020
+        },
+        {
+          "id": "database_rls",
+          "status": "operational",
+          "checkedAt": "2026-12-05T08:01:43.520Z",
+          "latencyMs": 1082
+        },
+        {
+          "id": "edge_functions",
+          "status": "operational",
+          "checkedAt": "2026-12-05T08:01:43.520Z",
+          "latencyMs": 547
         }
       ]
     }

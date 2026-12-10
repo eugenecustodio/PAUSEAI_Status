@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T13:42:49.506Z",
+  "generatedAt": "2026-12-10T04:39:59.443Z",
   "samples": [
     {
       "generatedAt": "2026-12-03T13:54:00.073Z",
@@ -495,6 +495,37 @@
           "status": "operational",
           "checkedAt": "2026-12-09T13:42:49.506Z",
           "latencyMs": 605
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-10T04:39:59.443Z",
+      "overallStatus": "operational",
+      "stale": false,
+      "checks": [
+        {
+          "id": "auth_gateway",
+          "status": "operational",
+          "checkedAt": "2026-12-10T04:39:59.443Z",
+          "latencyMs": 912
+        },
+        {
+          "id": "synthetic_account",
+          "status": "operational",
+          "checkedAt": "2026-12-10T04:39:59.443Z",
+          "latencyMs": 891
+        },
+        {
+          "id": "database_rls",
+          "status": "operational",
+          "checkedAt": "2026-12-10T04:39:59.443Z",
+          "latencyMs": 609
+        },
+        {
+          "id": "edge_functions",
+          "status": "operational",
+          "checkedAt": "2026-12-10T04:39:59.443Z",
+          "latencyMs": 560
         }
       ]
     }

@@ -1,38 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T23:39:48.526Z",
+  "generatedAt": "2026-12-21T02:44:02.546Z",
   "samples": [
-    {
-      "generatedAt": "2026-12-13T23:52:09.636Z",
-      "overallStatus": "operational",
-      "stale": false,
-      "checks": [
-        {
-          "id": "auth_gateway",
-          "status": "operational",
-          "checkedAt": "2026-12-13T23:52:09.636Z",
-          "latencyMs": 1043
-        },
-        {
-          "id": "synthetic_account",
-          "status": "operational",
-          "checkedAt": "2026-12-13T23:52:09.636Z",
-          "latencyMs": 1045
-        },
-        {
-          "id": "database_rls",
-          "status": "operational",
-          "checkedAt": "2026-12-13T23:52:09.636Z",
-          "latencyMs": 623
-        },
-        {
-          "id": "edge_functions",
-          "status": "operational",
-          "checkedAt": "2026-12-13T23:52:09.636Z",
-          "latencyMs": 628
-        }
-      ]
-    },
     {
       "generatedAt": "2026-12-14T14:19:47.654Z",
       "overallStatus": "operational",
@@ -805,6 +774,37 @@
           "status": "operational",
           "checkedAt": "2026-12-20T23:39:48.526Z",
           "latencyMs": 877
+        }
+      ]
+    },
+    {
+      "generatedAt": "2026-12-21T02:44:02.546Z",
+      "overallStatus": "operational",
+      "stale": false,
+      "checks": [
+        {
+          "id": "auth_gateway",
+          "status": "operational",
+          "checkedAt": "2026-12-21T02:44:02.546Z",
+          "latencyMs": 711
+        },
+        {
+          "id": "synthetic_account",
+          "status": "operational",
+          "checkedAt": "2026-12-21T02:44:02.546Z",
+          "latencyMs": 702
+        },
+        {
+          "id": "database_rls",
+          "status": "operational",
+          "checkedAt": "2026-12-21T02:44:02.546Z",
+          "latencyMs": 759
+        },
+        {
+          "id": "edge_functions",
+          "status": "operational",
+          "checkedAt": "2026-12-21T02:44:02.546Z",
+          "latencyMs": 538
         }
       ]
     }
